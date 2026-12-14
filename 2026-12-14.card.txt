@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-14
+Thread: The Fluorescent-Pink Thread and the Cocked Primer are touched (neither advanced). Seven Phials not advanced.
+Witness: toll-keeper with lantern, shut gate with brass padlock, brass balance scale with two birds, teal table, pink thread, yellow-green line, amber dawn band, blank calendar block.
+Chain: recent pieces were woodblock, chalk drawing, tapestry, oil painting and cyanotype. Today stained glass. Mood: a long quiet, light returning.
+Mark: a month has passed since the last piece. The gate is still shut, frost and a cobweb mark the wait, and the calendar block is blank. Work waiting on Will (vault search index test questions, voice tests, the transcriber contest) has not moved in the record this loop reads.
+Seal: open: the test-set approval for the vault search index, voice-model tests, the transcriber contest. Closed: nothing. Awaiting Will: those same decisions.
+Drift: the keeper rendered as a hooded, robed figure in white rather than a paper figure; the primer became a small brass locomotive-like cart on the teal table; the pink thread reaches the primer at one end but near the keeper's hand at the other rather than the padlock; the calendar block has binder rings and blank gold pages; the yellow-green line starts at the lantern's base and runs under the table; frost is heavier than a thin dusting. Same truth kept: gate shut, frost and cobweb mean long unvisited, scale level, thread joins the primer. The thread's end moving from the padlock to the keeper's hand is the load-bearing change; kept and disclosed.
+Origin: the month-long gap since the last piece, with the same decisions still waiting, suggested the frost and the blank calendar.
+Text: [unclear] — possible tiny marks in the bottom-right corner; two reads of the same corner disagreed, so none is transcribed. No focal text.
+Decision: keep — the gate is shut and the new elements (frost, cobweb, blank calendar) read clearly.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-14 08:30:45) · returned 1024x576 · 1026077 bytes · from tool-result-file · no resize/edit
