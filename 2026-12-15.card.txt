@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-15
+Thread: Seven Phials, Cocked Primer and Pink Thread all stay open and unadvanced; the pink thread is carried taut from padlock to primer.
+Witness: paper toll-keeper with lantern, shut padlocked gate, brass balance scale with two birds, teal table, cocked primer, yellow-green line, amber dawn band.
+Chain: yesterday's stained glass in frost and indigo gives way to sumi-e ink wash on cream paper; the cold of the frost begins to thaw.
+Mark: the vault search index test questions, the voice-model tests and the transcriber contest still wait on Will's word; nothing new was decided overnight, so the piece paints waiting turning slowly to melt.
+Seal: open: test-question approval, voice tests, transcriber contest, verdicts. Closed: nothing. Awaits Will: those approvals.
+Drift: The gate rendered as dark wooden-looking slats rather than iron; the scale is not level (the green bird's pan sits lower) and the two birds are near the same size; the bowl is in front of the keeper rather than under the icicle, with the drop falling from an icicle hung on the padlock. The truth is kept: shut gate, thaw, unequal-but-balanced scale. Unprompted: a faint blue frost stain along the gate's foot.
+Origin: yesterday's frosted gate suggested the thaw: an icicle dripping into a bowl as the first sign that waiting is changing something.
+Text: no focal text
+Decision: keep — every load-bearing element (shut gate, padlock, pink thread to primer, thaw drop, amber dawn) reads true.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-15 08:30:43) · returned 1024x576 · 989416 bytes · from tool-result-file · no resize/edit
