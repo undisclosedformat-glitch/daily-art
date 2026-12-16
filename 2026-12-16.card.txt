@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-16
+Thread: Cocked Primer, Fluorescent-Pink Thread and Seven Phials all stay open; the primer is not advanced today. No arc advanced or closed.
+Witness: paper toll-keeper with lantern, shut gate with brass padlock, balance scale with green bird and gold-and-black bird, pink thread, primer, yellow-green line, melting icicles carried from yesterday.
+Chain: Sumi-e ink wash yesterday, stained glass the day before; today a flat, print-style illustration in the same indigo, teal, cream and brass palette.
+Mark: the vault search index is designed and approved in principle, but its 20 test questions still wait on Will's sign-off; the new brass approval stamp is that sign-off, ready and unused.
+Seal: Open — test-set approval, voice tests, transcriber contest, verdicts. Closed — nothing. Awaiting Will — the stamp.
+Drift: the stamp rests flat on the inkpad rather than hovering raised, still unpressed, blank card beneath, so the same truth holds (kept). Rendering is a smooth flat vector-like print, not grainy risograph with misregistration. The cocked primer sits near the right foreground, not the far corner. No amber dawn band is visible; the sky is plain cream. Snow and icicles hang from the gate top, unprompted in that amount.
+Origin: yesterday's quiet waiting on the vault search test questions suggested an approval stamp as today's new object.
+Text: no focal text
+Decision: keep — every load-bearing element (shut gate, unpressed stamp, blank card, level scale, pink thread) reads true.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-16 08:30:46) · returned 1024x576 · 1081124 bytes · from tool-result-file · no resize/edit
