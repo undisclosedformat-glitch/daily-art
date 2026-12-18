@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-18
+Thread: The Cocked Primer and the Fluorescent-Pink Thread are both present and unchanged; the thread runs padlock to primer. The Seven Phials are not advanced. No arc advanced or closed.
+Witness: toll-keeper with lantern, shut gate with brass padlock, balance scale with the two birds, approval stamp and blank card (from 12-16), pink thread, primer, yellow-green line, icicles (from 12-15).
+Chain: engraving-and-wash after stained glass, sumi-e and riso; same indigo, teal, cream and brass palette with the amber dawn band.
+Mark: the week's open questions (vault search index test questions, voice tests, transcriber contest) are still waiting on Will; nothing new was decided, so the stamp sits unused.
+Seal: open — all three items still await Will; closed — nothing; the gate stays shut.
+Drift: the hourglass was asked to have all its sand in the lower bulb, but some sand remains in the upper bulb — same truth (time is still running while waiting), kept. The stamp face carries unrequested circular lettering (gibberish, not focal); a small scribble mark sits at the right edge; the keeper reaches a hand to the padlock. The two birds sit on the scale pans, level-ish.
+Origin: the 12-16 stamp waiting for a yes suggested the hourglass, a way to show the waiting itself has duration.
+Text: no focal text; unrequested stamp-face lettering reads [unclear]
+Decision: keep — every load-bearing element tells the prompted truth.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-18 08:30:36) · returned 1024x576 · 1167429 bytes · from tool-result-file · no resize/edit
