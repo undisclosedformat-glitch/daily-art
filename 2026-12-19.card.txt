@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-19
+Thread: The Cocked Primer, the Fluorescent-Pink Thread and the Seven Phials stay open and unadvanced; the primer is still cocked. WILD-001 (yellow-green line) is present and unadvanced.
+Witness: toll-keeper with lantern, shut gate with padlock and icicles, balance scale with two sleeping birds, teal table, cocked primer, pink thread, yellow-green line, amber dawn band.
+Chain: after Friday's engraving, a backlit paper-cut shadowbox in indigo, teal and brass; mood is quiet waiting with a thaw under way.
+Mark: the vault search index test questions, the voice tests and the transcriber contest all still wait on Will's word. The system is in a holding pattern.
+Seal: Open: all of the above, plus the gate. Closed: nothing. Awaiting Will: approval of the search-index test questions.
+Drift: The lantern is lit and set on the floor by the keeper's foot, not held unlit in the lap as prompted. The primer reads as a small brass cannon. The pink thread runs from the lantern's base to the primer rather than from the padlock, and the yellow-green line runs from the key. The birds read as calm, not clearly asleep. All of these keep the same truth (waiting, still connected), so they are kept. The prompt's key on a hook came out as drawn.
+Origin: Yesterday's hourglass ran both ways with the stamp still waiting, which suggested a small tool made ready but unused: the key on its hook.
+Text: no focal text
+Decision: keep — departures preserve the waiting-and-connected meaning; no text present.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-19 08:30:29) · returned 1024x576 · 764952 bytes · from tool-result-file · no resize/edit
