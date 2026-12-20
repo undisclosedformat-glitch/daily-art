@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-20
+Thread: The Cocked Primer and The Fluorescent-Pink Thread stay open; the thread now runs up to a bell as well as to the primer. Seven Phials not advanced.
+Witness: paper toll-keeper with lantern, shut gate with brass padlock, brass key, balance scale with green and gold-and-black birds, teal table, pink thread, cocked primer, yellow-green line, amber dawn band.
+Chain: yesterday's layered paper-cut shadowbox, deep indigo and teal; today a flatter, print-like blue-and-cream study with a quiet Sunday dawn.
+Mark: the vault search index test questions, the voice tests and the transcriber contest still wait on Will's approval; nothing moved over the weekend, and the bell stands for a signal nobody has rung yet.
+Seal: open — test-question approval, voice tests, transcriber contest. Closed — nothing. Awaits Will: a yes on the test set.
+Drift: the render is not a cyanotype; it reads as a muted screen-print with soft grain. The keeper stands instead of sitting. The key hangs from a rope beside the bell tag, not on a wall hook. The pink thread is tied to the bell's clapper, which the prompt did not ask for; it tells the same truth (the signal is wired and unrung), so it is kept. The yellow-green line became a glowing edge on the table. Unprompted: starry sky, calm sea-like horizon.
+Origin: the weekend of unanswered approvals suggested a bell, something wired to ring the moment an answer arrives.
+Text: no focal text; the tag is blank.
+Decision: keep — every departure still tells the same truth.
+RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-20 08:31:29) · returned 1024x576 · 1069586 bytes · from tool-result-file · no resize/edit
