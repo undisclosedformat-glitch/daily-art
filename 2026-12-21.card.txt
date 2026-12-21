@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-21
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both present; the pink thread runs from the table to the primer. The Seven Phials not advanced; the gate stays shut.
+Witness: paper toll-keeper, lantern, shut frosted gate with brass padlock and icicles, level brass scale with green and gold-and-black birds, teal-edged walnut table, brass primer, pink thread, yellow-green table-edge line, amber dawn band.
+Chain: follows the 12-20 muted screen-print; today is thick impasto oil painting in the same indigo, teal, cream and brass palette, with the dawn band cooler and thinner than recent days.
+Mark: Monday, the shortest day of the year. The vault search index test questions, voice tests and the transcriber contest still wait on Will; nothing new was unblocked.
+Seal: Open: the test-question approval and the other waiting decisions. Closed: nothing. Awaiting Will: approval to proceed.
+Drift: The sundial's shadow is short, not the long solstice shadow the prompt asked for, so the "longest day" idea is carried by the words and date rather than the image. The sundial face shows small roman-numeral-like marks although unmarked ticks were requested (texture, not focal). The primer sits on the right of the table, not in a far corner. The lantern is a separate lamp on the table, not held. The scale is nearly level.
+Origin: the winter solstice on the calendar, the shortest day, suggested the sundial as the new element.
+Text: no focal text (sundial numerals are decorative marks, [unclear])
+Decision: keep — the departures do not reverse the picture's meaning of waiting before a shut gate.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-21 08:31:33) · returned 1024x576 · 1026716 bytes · from tool-result-file · no resize/edit
