@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-22
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both present; the pink thread runs from the table to the primer. The Seven Phials not advanced; the gate stays shut.
+Witness: paper toll-keeper, lantern, shut gate with brass padlock and icicles, brass balance scale with green and gold-and-black birds, teal-edged walnut table, brass primer, pink thread, amber dawn band, brass kettle.
+Chain: follows the 12-21 impasto oil painting; today is a woodblock-style print in the same indigo, teal, cream and brass palette, with the dawn band a little wider.
+Mark: Tuesday. The vault search index test questions, voice tests and the transcriber contest still wait on Will; nothing new was unblocked.
+Seal: Open: the test-question approval and the other waiting decisions. Closed: nothing. Awaiting Will: approval to proceed.
+Drift: The keeper is not holding the lantern; it sits on the table, and the keeper's folded legs show beneath the table. The scale tips toward the gold-and-black bird rather than staying level. The primer lies on its side on the snow at the lower right, not cocked in a corner, still joined by the pink thread. The yellow-green table-edge line did not render; the table edge is teal. The gate reads as a row of tall bars with the padlock on a central post. Snow ground and a thick curl of steam were unprompted.
+Origin: the day after the solstice, the first day the light slowly returns, suggested a kettle warming the cold as the new element.
+Text: no focal text
+Decision: keep — the departures do not reverse the picture's meaning of patient waiting before a shut gate.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-22 08:31:35) · returned 1024x576 · 1034509 bytes · from tool-result-file · no resize/edit
