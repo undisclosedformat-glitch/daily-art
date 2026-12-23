@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-23
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both present; the thread runs from the keeper's hand to the primer. The Seven Phials not advanced; the gate stays shut.
+Witness: paper toll-keeper, lantern, shut gate with brass padlock and icicles, brass balance scale with green and gold-and-black birds, teal-edged walnut table, brass primer, pink thread, amber dawn band, evergreen wreath.
+Chain: follows the 12-22 woodblock print; today is a woven wool tapestry in the same indigo, teal, cream and brass palette.
+Mark: Wednesday. The vault search index test questions, voice tests and the transcriber contest still wait on Will; nothing new was unblocked.
+Seal: Open: the test-question approval and the other waiting decisions. Closed: nothing. Awaiting Will: approval to proceed.
+Drift: The tapestry weave shows in the sky, gate and ground, but the keeper, birds, table, lantern and padlock render as photographic objects set on the weave. The pink thread runs from the keeper's hand to the primer rather than from the table. The primer is a small brass fitting on the floor at right, not clearly cocked. The scale is slightly unlevel, tipping toward the gold-and-black bird. The scene has no table-edge line, and the amber dawn band sits behind the gate at mid-height.
+Origin: the winter season, two days before Christmas, suggested an evergreen wreath on the gate as the new element.
+Text: no focal text
+Decision: keep — the departures do not reverse the picture's meaning of patient waiting before a shut gate.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-23 08:31:17) · returned 1024x576 · 1409896 bytes · from tool-result-file · no resize/edit
