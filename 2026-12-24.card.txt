@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-24
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both present; the thread runs across the snow from the table to the primer. The Seven Phials not advanced; the gate stays shut.
+Witness: paper toll-keeper, brush, easel with canvas, lantern, shut gate with brass padlock, icicles and wreath, brass balance scale with green and gold-and-black birds, teal-edged walnut table, brass primer, pink thread, amber dawn band.
+Chain: follows the 12-23 woven tapestry; today is a mid-century gouache picture-book illustration in the same indigo, teal, cream and brass palette.
+Mark: Thursday, Christmas Eve, and an easel day: the piece shows its own making, the keeper painting the scene that contains the keeper. The vault search index test questions, voice tests and the transcriber contest still wait on Will; nothing new was unblocked.
+Seal: Open: the test-question approval and the other waiting decisions. Closed: nothing. Awaiting Will: approval to proceed.
+Drift: The thread runs from the table, not the keeper's hand, to a large brass primer that looks more like a press fitting and is not clearly cocked. The keeper has a rosy painted face. The canvas shows a tiny gate, wreath, table and keeper, so the painting does contain the scene. The scale is near level, a little low on the gold-and-black bird's side. The dawn band sits low behind the gate, with a cool teal sky above. Snow-roofed gate top and icicles are unprompted set dressing.
+Origin: Christmas Eve and the thirteenth-piece easel rule suggested the easel and painted canvas as the new element.
+Text: no focal text
+Decision: keep — the departures do not reverse the picture's meaning of patient waiting before a shut gate, and the easel reads clearly.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-24 08:31:12) · returned 1024x576 · 1030186 bytes · from tool-result-file · no resize/edit
