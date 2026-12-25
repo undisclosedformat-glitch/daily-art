@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-25
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both appear; the thread runs from the keeper's hand to the primer. The Seven Phials not advanced. No arc advanced or closed.
+Witness: paper toll-keeper, lit lantern, shut gate with wreath and icicles, brass balance scale with green and gold-and-black birds, teal table, pink thread, cocked primer.
+Chain: Follows the Christmas Eve easel gouache; moves from picture-book gouache to stained glass, same indigo/teal/brass palette with the amber dawn band.
+Mark: Christmas morning with the same decisions still waiting on Will (search index test questions, voice tests, transcriber contest); the gate stays shut, and a parcel with a blank tag sits unopened at the keeper's feet.
+Seal: Open: the gate, the primer, the three waiting decisions. Closed: nothing. Awaits Will: his word on those decisions.
+Drift: The gate shows a brass double lock plate with two keyholes rather than a single padlock; the parcel is a pale glowing box with a gold string and a tag; the scale stands on the table beside the keeper rather than in the middle; the primer is a small brass clamp-like device. Each still tells the same truth (shut gate, unopened gift, waiting). Rendered as painted glass with leading; the glass tag is blank.
+Origin: The unopened parcel came from the holiday itself, set against yesterday's easel piece: a gift is the new element that waits like everything else.
+Text: no focal text
+Decision: keep — all load-bearing elements present and the departures tell the same truth.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-25 08:31:16) · returned 1024x576 · 819337 bytes · from tool-result-file · no resize/edit
