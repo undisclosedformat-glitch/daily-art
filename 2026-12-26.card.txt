@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-26
+Thread: The Cocked Primer and the Fluorescent-Pink Thread both appear; the thread now ties to the gate's lock plate and runs to a brass spool at the far end. The Seven Phials not advanced. No arc advanced or closed.
+Witness: paper toll-keeper, lit lantern, shut gate with wreath and icicles, brass balance scale with green and gold-and-black birds, teal table, pink thread, brass primer-like spool, opened parcel.
+Chain: Follows the Christmas stained glass; moves to a soft ink-and-watercolor wash, same indigo/teal/brass palette with the amber dawn band.
+Mark: The day after Christmas, with the same decisions still waiting on Will (search index test questions, voice tests, transcriber contest); the gift is open but the gate stays shut.
+Seal: Open: the gate, the primer, the three waiting decisions, whatever the map shows. Closed: nothing. Awaits Will: his word on those decisions.
+Drift: Rendered as watercolor over ink rather than pure ink wash. The keeper sits inside the box rather than standing beside it. The pink thread ties to the lock plate, not the keeper's hand, and the primer is a brass spool. The map is unfolded with faint route-like lines and colored dots instead of blank. There is an unprompted signature scribble and small corner stamp. The gate, wreath, open parcel, birds and scale are all as prompted. Each departure still tells the same truth (shut gate, opened gift, waiting).
+Origin: The opened parcel followed yesterday's unopened one: once the gift is open, what was inside becomes the new element that still waits.
+Text: no focal text (a signature-like scribble at lower right and a small corner stamp, both [unclear])
+Decision: keep — all load-bearing elements present and the departures tell the same truth.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-26 08:31:12) · returned 1024x576 · 1050360 bytes · from tool-result-file · no resize/edit
