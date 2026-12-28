@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-28
+Thread: Cocked Primer and Fluorescent-Pink Thread open and carried (the pink thread runs from the keeper's hand to the primer, here a brass fitting at the table's right edge). Seven Phials not advanced. No arc advanced or closed.
+Witness: paper toll-keeper with lantern, shut gate with brass padlock, icicles and evergreen sprigs, balance scale with a green bird and a gold-and-black bird, teal table, cocked primer.
+Chain: yesterday's long-exposure miniature photograph becomes a three-ink risograph print; indigo, teal, brass palette unchanged, with the pink thread printed as the third ink.
+Mark: a standing screen with two peepholes onto the same sealed box, one with a verdict tag and one with only raw slips, encodes the plan to test whether a reviewer who sees only the evidence catches what one who sees the first verdict misses. The case source for that test is not yet chosen. The daily operations brief is the open book at the screen's foot. The queued decisions (search test questions, voice tests, transcriber contest) still wait on Will.
+Seal: open — which cases to test, and the three queued decisions; closed — nothing; awaiting Will — choosing the case source.
+Drift: the gate renders as a window frame with the padlock hanging on its central bars, no wreath, only sprigs; the folded brief became an open book with grey smudges; the primer sits at the right table edge beside the scale instead of a far corner; the verdict tag is hard to read and the left peephole's box is clean (same truth: two views of one box, kept); the scale shows one bird per pan.
+Origin: the reading of the Hyperfirm essay, with its claim that a second, independent look at raw evidence catches errors the first path misses, suggested the two peepholes onto one box.
+Text: no focal text
+Decision: keep — two views of one box still tell the truth of independent review; no load-bearing element contradicts the intent.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-28 08:31:12) · returned 1024x576 · 1159044 bytes · from tool-result-file · no resize/edit
