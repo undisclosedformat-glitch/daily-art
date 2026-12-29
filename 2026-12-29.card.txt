@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-29
+Thread: Cocked Primer and Fluorescent-Pink Thread both present (pink thread runs from the keeper's hand past the envelopes to the primer); Seven Phials not advanced; no arc advanced or closed.
+Witness: paper toll-keeper with lantern, shut frosted gate with padlock, icicles and evergreen sprigs, balance scale with green and gold-and-black birds, teal table, cocked brass primer.
+Chain: yesterday's three-ink risograph print gives way to soft chalk pastel on dark paper; same indigo/teal/cream/brass palette, quiet waiting mood.
+Mark: the independent-review test still has no chosen case source; the piece encodes a stack of closed cases, sealed, with one opened by a lamp for a second look.
+Seal: open — Will has not picked the case source for the review test; vault search test questions, voice tests and transcriber contest also still wait on Will. Closed — nothing.
+Drift: The prompt asked for twenty envelopes in four rows; the render shows fifteen in three rows. Same truth (many sealed cases, one opened to the light), so kept and disclosed; the number 20 is not carried by this image. Also unprompted: the lifted envelope sits at the right end of the front row with its flap propped like a small lamp; the primer reads as a small brass roller-shaped cylinder.
+Origin: the Hyperfirm independent-review pilot calls for a batch of closed cases frozen and sealed, which suggested the grid of envelopes.
+Text: no focal text
+Decision: keep — all load-bearing elements (keeper, gate, thread to primer, scale, lit envelope) match the prompt's intent; only the count differs.
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-29 08:31:07) · returned 1024x576 · 1008474 bytes · from tool-result-file · no resize/edit
