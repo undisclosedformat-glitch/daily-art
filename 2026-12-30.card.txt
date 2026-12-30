@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-30
+Thread: Cocked Primer and Fluorescent-Pink Thread both present (thread runs across the table to the primer); Seven Phials not advanced; no arc advanced or closed.
+Witness: paper toll-keeper with lantern, shut frosted gate with padlock and icicles, opened envelope, brass balance scale with a green bird and a gold-and-black bird, teal table, cocked brass primer, a brass magnifying lens.
+Chain: yesterday's soft chalk pastel gives way to a cyanotype blueprint look; same indigo/teal/cream/brass palette, quiet waiting mood.
+Mark: the independent-review test still has no chosen case source; the piece encodes the one opened envelope from yesterday now held up and examined by a second pair of eyes.
+Seal: open — case source for the review test, vault search test questions, voice tests, transcriber contest; the gate stays shut; awaiting Will.
+Drift: prompt asked for two lenses and a sheet of paper drawn from the envelope; render shows one lens and a glowing white disc in the envelope mouth, no amber dawn band, and the padlock hangs unattached in front of the gate. The single lens still reads as a second look and the glow as the lit contents, so kept. A small blueprint sketch of a building appeared unprompted in the lower right corner.
+Origin: yesterday's lifted envelope with its spilling light suggested holding it up for a second look through a lens.
+Text: no focal text
+Decision: keep — departures do not change what the image says (one envelope examined under a lens).
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-30 08:31:11) · returned 1024x576 · 1198754 bytes · from tool-result-file · no resize/edit
