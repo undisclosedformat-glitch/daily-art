@@ -1,0 +1,11 @@
+Provenance Card — 2026-12-31
+Thread: Cocked Primer and Fluorescent-Pink Thread both present (thread runs from the lantern across the table to the primer); Seven Phials not advanced; no arc advanced or closed.
+Witness: paper toll-keeper with lantern, shut frosted gate with icicles, brass balance scale with a green bird and a gold-and-black bird, teal table, cocked brass primer, a brass sand-timer, a brass clock.
+Chain: yesterday's cyanotype blueprint gives way to a layered paper-cut shadow box with backlight; same indigo/teal/cream/brass palette, quiet waiting mood, amber dawn band restored.
+Mark: the independent-review test still has no chosen case source, and vault search test questions, voice tests and the transcriber contest still wait on Will; the piece marks the last day of the year with the waiting unchanged.
+Seal: open — case source for the review test, vault search test questions, voice tests, transcriber contest; the gate stays shut; awaiting Will.
+Drift: the prompt asked for a gate with a padlock; the render shows a folding frosted screen-gate with a brass keyhole plate instead, still shut. Clock hands point to roughly twenty past eleven rather than straight up, and the sand-timer's upper bulb is nearly empty with a pile below — both still read as the year almost over. The firework is a paper sunburst. The primer is a small brass winch-like machine. Unprompted: a brass key ring beside the clock and a distant lake and hills behind the gate. The truth (a shut gate, time running out) is unchanged, so kept.
+Origin: the calendar itself, New Year's Eve, suggested putting time on the table beside the unchanged waiting.
+Text: no focal text
+Decision: keep — departures do not change what the image says (a shut gate, a keeper waiting as the year runs out).
+Receipt: RECEIPT: endpoint fal-ai/flux-2-pro (log 2026-12-31 08:31:05) · returned 1024x576 · 704209 bytes · from tool-result-file · no resize/edit
