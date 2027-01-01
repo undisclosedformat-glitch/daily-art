@@ -1,0 +1,11 @@
+Provenance Card — 2027-01-01
+Thread: Cocked Primer and Fluorescent-Pink Thread both carried, unchanged; Seven Phials not advanced. No arc advanced or closed today.
+Witness: paper toll-keeper with lit lantern, shut frosted gate with padlock and icicles, brass balance scale with a green bird and a gold-and-black bird, teal table, pink thread to the primer, amber dawn band.
+Chain: yesterday a layered paper-cut shadow box; today a flat vintage-poster lithograph. Same indigo, teal, cream and brass palette, with a hopeful first-morning note.
+Mark: the calendar year turned. The independent-review test still has no chosen case source, and the vault search and voice tests still wait on Will; the gate stays shut.
+Seal: open — case source for the independent-review test, vault search test questions, voice tests, transcriber contest. Closed — nothing. Awaits Will — those four choices.
+Drift: the gate rendered as tall iron bars rather than a solid frosted panel, with the padlock hanging in front of the bars (same truth: shut and locked). The calendar's star sticker sits in the bottom-right square, not the first square, so it reads as the year's last day marked rather than its first. Unprompted: the keeper wears cream overalls and a paper cap; the primer is a small brass cannon-like device on wheels.
+Origin: The year-end turn and the still-unchosen test case suggested a fresh calendar page, a new year's blank grid, set beside a gate that has not moved.
+Text: no focal text (calendar grid is empty of numerals)
+Decision: keep — the calendar and shut gate both read as intended; the star's position is a harmless shift disclosed in Drift.
+RECEIPT: endpoint fal-ai/flux-2-pro (log 2027-01-01 08:31:02) · returned 1024x576 · 1122195 bytes · from tool-result-file · no resize/edit
