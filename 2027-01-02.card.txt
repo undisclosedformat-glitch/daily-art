@@ -1,0 +1,11 @@
+Provenance Card — 2027-01-02
+Thread: Cocked Primer and Fluorescent-Pink Thread both carried, unchanged; Seven Phials not advanced. No arc advanced or closed today.
+Witness: paper toll-keeper with lit lantern, shut iron-barred gate with padlock and icicles, brass balance scale with a green bird and a gold-and-black bird, teal table, pink thread to the primer, amber dawn band.
+Chain: yesterday a flat vintage-poster lithograph; today a hand-colored glass lantern slide. Same indigo, teal, cream and brass palette, quieter Saturday mood.
+Mark: a daily written operations brief is being trialed, with a week of delivered briefs to be read before anything is decided; the independent-review test case source, vault search test questions, voice tests and transcriber contest still wait on Will; the gate stays shut.
+Seal: open — the brief trial's verdict, case source for the independent-review test, vault search test questions, voice tests, transcriber contest. Closed — nothing. Awaits Will — those choices.
+Drift: the prompt asked for seven folded bulletins with one softly glowing; the render shows five, and two of them glow red-pink along their tops rather than one warm gold (same truth: a row of blank cards, freshest at the lit end, but the count of seven is lost). Gate rendered as iron bars with padlock on a central latch (shut). The keeper wears a fedora and coat; the primer is a brass spool-and-reel device, and the pink thread is held at the keeper's hip. Unprompted: dark vignette and rounded slide-frame edge.
+Origin: the newly started daily brief, meant to be read for a week of mornings, suggested a row of folded cards with the newest one lit.
+Text: no focal text (cards and gate plate blank)
+Decision: keep — the shut gate, keeper, thread and row of blank cards all read as intended; the miscount is disclosed in Drift.
+RECEIPT: endpoint fal-ai/flux-2-pro (log 2027-01-02 08:31:03) · returned 1024x576 · 865938 bytes · from tool-result-file · no resize/edit
